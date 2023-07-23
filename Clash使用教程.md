@@ -6,14 +6,16 @@
 </h1>
 
 ## 特点
-一款**开源**，小而美的clash客户端，支持 Windows x64, Linux x86_64 and macOS 11+
+> 一款**开源**，小而美的clash客户端，支持 Windows x64, Linux x86_64 and macOS 11+
+
+> 支持meta内核，clash内核，部分premium内核
 
 [github仓库](https://github.com/zzzgydi/clash-verge)
 
 ## 下载
-依赖Webview2，win10以上一般已经自带Webview2，如果clash软件打不开，试着下载[Webview2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
+* 依赖Webview2，win10以上一般已经自带Webview2，如果clash软件打不开，试着下载[Webview2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
 
-下载符合你系统的的[clash release](https://github.com/zzzgydi/clash-verge/releases)
+* 下载符合你系统的的[clash release](https://github.com/zzzgydi/clash-verge/releases)
 
 ## 步骤
 下面以windows为例开始介绍：
