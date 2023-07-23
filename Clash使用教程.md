@@ -75,7 +75,7 @@ proxy-providers:
 `use: &use {***use: [provider1]}`→`use: &use {***use: [provider1, provider2]}`
 
 ## Clash导入本地配置
-把手搓的.yaml文件导入Clash就可以了
+把手搓的`.yaml`文件导入Clash就可以了
 
 <div align="left">
   <img src="https://github.com/Toperlock/Clash/assets/86833913/2da6369a-0779-4abf-8a13-b34026824bf9)" alt="demo1" width="32%" />
