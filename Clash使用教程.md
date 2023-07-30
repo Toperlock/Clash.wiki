@@ -10,7 +10,7 @@
 
 > 支持meta内核，clash内核，部分premium内核
 
-[github仓库](https://github.com/zzzgydi/clash-verge)
+> [github仓库](https://github.com/zzzgydi/clash-verge)
 
 
 # Windows
