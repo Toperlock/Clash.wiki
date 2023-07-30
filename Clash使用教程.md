@@ -54,7 +54,7 @@
   <img src="https://github.com/Toperlock/Clash/assets/86833913/29f2adf0-94a8-4143-bb04-b377d1b277de)" alt="download" width="50%" />
 </div>
 
-* 打开终端 （Terminal）输入指令后输入开机密码（密码不显示）
+* 打开终端 （Terminal）输入指令后输入开机密码（输入密码不显示）
 
 > `sudo xattr -r -d com.apple.quarantine /Applications/Clash\ Verge.app`
 
