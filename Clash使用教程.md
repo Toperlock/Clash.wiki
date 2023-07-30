@@ -12,17 +12,17 @@
 
 [github仓库](https://github.com/zzzgydi/clash-verge)
 
-## 下载
-* 依赖Webview2，win10以上一般已经自带Webview2，如果clash软件打不开，试着下载[Webview2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
-
-* 下载符合你系统的的[clash release](https://github.com/zzzgydi/clash-verge/releases)
 
 # Windows
 
 ## 步骤
-下面以windows为例开始介绍：
+
+* 依赖Webview2，win10以上一般已经自带Webview2，如果clash软件打不开，试着下载[Webview2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/#download-section)
+
+* 下载符合你系统的的[clash release](https://github.com/zzzgydi/clash-verge/releases)
 
 * 下载名称为`_x64_portable_`的绿色免安装版压缩包并解压
+
 <div align="left">
   <img src="https://github.com/Toperlock/Clash/assets/86833913/7513cd4e-75d7-4b49-ba88-18e92c52bf1a)" alt="download" width="50%" />
 </div>
@@ -38,9 +38,12 @@
 # MacOS
 
 ## 步骤
-Mac（Intel 版本）下载文件名类似 `Clash.Verge_x.x.x_x64.dmg`
 
-Mac（M1/M2 版本）下载文件名类似 `Clash.Verge_x.x.x_aarch64.dmg`
+* 下载符合你系统的的[clash release](https://github.com/zzzgydi/clash-verge/releases)
+
+> Mac（Intel 版本）下载文件名类似 `Clash.Verge_x.x.x_x64.dmg`
+
+> Mac（M1/M2 版本）下载文件名类似 `Clash.Verge_x.x.x_aarch64.dmg`
 
 * 打开下载的 Clash-verge 安裝文件
 
