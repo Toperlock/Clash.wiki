@@ -37,6 +37,7 @@
 
 # MacOS
 
+## 步骤
 Mac（Intel 版本）下载文件名类似 `Clash.Verge_x.x.x_x64.dmg`
 
 Mac（M1/M2 版本）下载文件名类似 `Clash.Verge_x.x.x_aarch64.dmg`
