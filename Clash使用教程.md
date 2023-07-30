@@ -19,7 +19,7 @@
 
 # Windows
 
-### 步骤
+## 步骤
 下面以windows为例开始介绍：
 
 * 下载名称为`_x64_portable_`的绿色免安装版压缩包并解压
@@ -35,12 +35,12 @@
 
 * 在配置里导入机场提供的Clash订阅即可使用
 
-### 无Clash订阅的使用方法
+## 无Clash订阅的使用方法
 > 使用网站提供的订阅转换（有泄露风险，自行承担后果）https://acl4ssr-sub.github.io/
 
 > 使用meta内核的代理软件支持通用订阅链接
 
-### 手搓Clash配置
+## 手搓Clash配置
 当机场或者网站提供的Clash订阅的配置规则可能不适用你，你需要自行修改规则
 
 不懂得修改你可以下载懒人配置，在配置里添加你的Clash订阅
@@ -80,7 +80,7 @@ proxy-providers:
 
 `use: &use {***use: [provider1]}`→`use: &use {***use: [provider1, provider2]}`
 
-### Clash导入本地配置
+## Clash导入本地配置
 把手搓的`.yaml`文件导入Clash就可以了
 
 <div align="left">
