@@ -17,7 +17,7 @@
 
 * 下载符合你系统的的[clash release](https://github.com/zzzgydi/clash-verge/releases)
 
-## Windows
+# Windows
 
 ### 步骤
 下面以windows为例开始介绍：
