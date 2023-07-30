@@ -35,12 +35,32 @@
 
 * 在配置里导入机场提供的Clash订阅即可使用
 
-## 无Clash订阅的使用方法
+# MacOS
+
+Mac（Intel 版本）下载文件名类似 `Clash.Verge_x.x.x_x64.dmg`
+
+Mac（M1/M2 版本）下载文件名类似 `Clash.Verge_x.x.x_aarch64.dmg`
+
+* 打开下载的 Clash-verge 安裝文件
+
+> 如果提示「無法開啟App，因為來自未知的開發者」，請參考 [Apple 官方幫助文檔](https://support.apple.com/zh-tw/guide/mac-help/mh40616/mac)。
+
+* 将 Clash-verge 应用程序拖入「Applications」文件夹中
+<div align="left">
+  <img src="https://github.com/Toperlock/Clash/assets/86833913/29f2adf0-94a8-4143-bb04-b377d1b277de)" alt="download" width="50%" />
+</div>
+
+* 打开终端 （Terminal）输入指令后输入开机密码（密码不显示）
+
+> `sudo xattr -r -d com.apple.quarantine /Applications/Clash\ Verge.app`
+
+# 无Clash订阅的使用方法
+
 > 使用网站提供的订阅转换（有泄露风险，自行承担后果）https://acl4ssr-sub.github.io/
 
 > 使用meta内核的代理软件支持通用订阅链接
 
-## 手搓Clash配置
+# 手搓Clash配置
 当机场或者网站提供的Clash订阅的配置规则可能不适用你，你需要自行修改规则
 
 不懂得修改你可以下载懒人配置，在配置里添加你的Clash订阅
@@ -80,7 +100,7 @@ proxy-providers:
 
 `use: &use {***use: [provider1]}`→`use: &use {***use: [provider1, provider2]}`
 
-## Clash导入本地配置
+# Clash导入本地配置
 把手搓的`.yaml`文件导入Clash就可以了
 
 <div align="left">
