@@ -71,7 +71,7 @@
 
 懒人配置模板：
 
-> [clash premium内核](https://github.com/Toperlock/Clash/blob/main/ClashforWindows.yaml) 该配置文件是通用配置。使用规则集`rule-providers`，需要有代理的前提才能下载这些规则集，或者把这份文件用在meta内核上，可以成功下载
+> [clash 内核](https://github.com/Toperlock/Clash/blob/main/ClashforWindows.yaml) 该配置文件是通用配置。使用规则集`rule-providers`，需要有代理的前提才能下载这些规则集，或者把这份文件用在meta内核上，可以成功下载
 
 > [clash meta内核](https://github.com/Toperlock/Clash/blob/main/MFI.yaml) 该配置有一些参数只能用在meta内核上。使用的是geoip和geosite规则，需要有代理的前提才能下载。可以先用其他配置让电脑能翻墙，再导入这份meta专属配置
 
