@@ -6,7 +6,7 @@
 </h1>
 
 ## 特点
-> 一款**开源**，小而美的clash客户端，支持 Windows x64, Linux x86_64 and macOS 11+
+> 一款**开源**，小而美的Clash客户端，支持 Windows x64, Linux x86_64 and macOS 11+
 
 > 支持meta内核，clash内核，部分premium内核
 
@@ -45,7 +45,7 @@
 
 > Mac（M1/M2 版本）下载文件名类似 `Clash.Verge_x.x.x_aarch64.dmg`
 
-* 打开下载的 Clash-verge 安裝文件
+* 打开下载的 Clash Verge 安裝文件
 
 > 如果提示「無法開啟App，因為來自未知的開發者」，請參考 [Apple 官方幫助文檔](https://support.apple.com/zh-tw/guide/mac-help/mh40616/mac)。
 
