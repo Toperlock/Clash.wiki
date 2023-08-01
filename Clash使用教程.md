@@ -49,7 +49,7 @@
 
 > 如果提示「無法開啟App，因為來自未知的開發者」，請參考 [Apple 官方幫助文檔](https://support.apple.com/zh-tw/guide/mac-help/mh40616/mac)。
 
-* 将 Clash-verge 应用程序拖入「Applications」文件夹中
+* 将 Clash Verge 应用程序拖入「Applications」文件夹中
 <div align="left">
   <img src="https://github.com/Toperlock/Clash/assets/86833913/29f2adf0-94a8-4143-bb04-b377d1b277de)" alt="download" width="50%" />
 </div>
