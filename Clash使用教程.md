@@ -75,7 +75,7 @@
 
 > [clash meta内核](https://github.com/Toperlock/Clash/blob/main/MFI.yaml) 该配置有一些参数只能用在meta内核上。使用的是geoip和geosite规则，需要有代理的前提才能下载。可以先用其他配置让电脑能翻墙，再导入这份meta专属配置
 
-下载文件到本地，文件格式为`.yaml`后缀可以选选择记事本打开，有vscode软件最佳，notepad++也行
+下载文件到本地，文件格式为`.yaml`后缀可以选择记事本打开，有vscode软件最佳，notepad++也行
 
 > 找到proxy-providers字段，里面根据提示添加Clash订阅链接。
 
