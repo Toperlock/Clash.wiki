@@ -77,7 +77,7 @@
 
 下载文件到本地，文件格式为`.yaml`后缀可以选择记事本打开，有vscode软件最佳，notepad++也行
 
-> 找到proxy-providers字段，里面根据提示添加Clash订阅链接。
+> 找到`proxy-providers`字段，里面根据提示添加Clash订阅链接。
 
 > 多个订阅可以使用网站的[订阅转换](https://acl4ssr-sub.github.io/)
 
@@ -98,7 +98,7 @@ proxy-providers:
 
 > `tmp1.yaml`、`tmp2.yaml`是存放订阅里的节点信息的文件，文件名可自行修改
 
-> 注意添加了provider2，锚点里也要相应增加
+> 注意添加了`provider2`，锚点里也要相应增加
 
 `auto: &auto {***use: [provider1]}`→`auto: &auto {***use: [provider1, provider2]}`
 
