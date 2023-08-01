@@ -94,9 +94,9 @@ proxy-providers:
     url: "" 
     path: ./proxy_providers/tmp2.yaml
 ```
-> provider1、provider2是订阅命名，可以自行修改
+> `provider1`、`provider2`是订阅命名，可以自行修改
 
-> tmp1.yaml、tmp2.yaml是存放订阅里的节点信息的文件，文件名可自行修改
+> `tmp1.yaml`、`tmp2.yaml`是存放订阅里的节点信息的文件，文件名可自行修改
 
 > 注意添加了provider2，锚点里也要相应增加
 
